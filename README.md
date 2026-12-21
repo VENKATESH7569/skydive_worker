@@ -1,5 +1,11 @@
 # skydive_worker · Two chats, one Mac
 
+[30-second demo in English](https://raw.githubusercontent.com/octer-ai/skydive_worker/demo/Skydive-Worker-Mac-30s-en.mp4) · [English subtitles](https://raw.githubusercontent.com/octer-ai/skydive_worker/demo/skydive-en.srt) · [中文版](https://raw.githubusercontent.com/octer-ai/skydive_worker/demo/Skydive-Worker-Mac-30s-zh.mp4) · [Project](https://github.com/octer-ai/skydive_worker)
+
+Watch the task list at 00:09. One teammate changes the brief while the other request stays on the list. At 00:19, Skydive saves a check for future deliveries in Self-Evolving Memory.
+
+The 30-second cut uses simulated Feishu chats, a guided Mac recording, added progress labels and AI narration.
+
 [Watch the full recording](https://raw.githubusercontent.com/octer-ai/skydive_worker/demo/late-set-2k.mp4) · 02:47 · 2K (2560 × 1440) · English · No audio
 
 | Time | What happens |
@@ -19,6 +25,12 @@
 The Mac recording runs continuously at normal speed. Some local file details are masked. We staged the Feishu messages locally and provided workflow instructions. Skydive operated the apps. Replies, files and memory stayed in the demo environment.
 
 # skydive_worker · 两个会话，一台 Mac
+
+[30 秒中文短片](https://raw.githubusercontent.com/octer-ai/skydive_worker/demo/Skydive-Worker-Mac-30s-zh.mp4) · [中文字幕](https://raw.githubusercontent.com/octer-ai/skydive_worker/demo/skydive-zh.srt) · [英文版](https://raw.githubusercontent.com/octer-ai/skydive_worker/demo/Skydive-Worker-Mac-30s-en.mp4) · [项目首页](https://github.com/octer-ai/skydive_worker/blob/main/README.zh-CN.md)
+
+看第 9 秒右侧的任务列表。一位同事改了需求，另一位的任务还在。到第 19 秒，Skydive 把交付前要核对片尾的经验写进自进化记忆。
+
+短片剪自 Mac 引导演示，飞书会话由本地模拟，含后期进度标注和 AI 配音。
 
 [观看完整录屏](https://raw.githubusercontent.com/octer-ai/skydive_worker/demo/late-set-2k.mp4) · 02:47 · 2K (2560 × 1440) · 英文界面 · 无音轨
 
