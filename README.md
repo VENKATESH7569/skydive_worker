@@ -2,6 +2,16 @@
 
 [30-second demo in English](https://raw.githubusercontent.com/octer-ai/skydive_worker/demo/Skydive-Worker-Mac-30s-en.mp4) · [English subtitles](https://raw.githubusercontent.com/octer-ai/skydive_worker/demo/skydive-en.srt) · [中文版](https://raw.githubusercontent.com/octer-ai/skydive_worker/demo/Skydive-Worker-Mac-30s-zh.mp4) · [Project](https://github.com/octer-ai/skydive_worker)
 
+## Try the desk offline · 免安装演练
+
+**[Download the single-page exercise / 下载离线体验包](https://raw.githubusercontent.com/octer-ai/skydive_worker/demo/try-worker.zip)** · [Inspect the HTML / 查看源码](try-worker.html)
+
+Unzip and open `try-worker.html` in a desktop browser. Play Peter, switch between Mia and Ben, deliver in either order and pick a reusable check. Try the wrong export first. We adapted the workspace layout and chat list from [Worker Desk](https://github.com/octer-ai/skydive_worker/blob/b9f02cf/desk.html). The prompts, results and coaching are scripted. Nothing is uploaded or sent. Reload to reset. No Skydive, Feishu or login required.
+
+解压后在桌面浏览器中打开 `try-worker.html`，右上角可切换中英文。试着先交付比价，再回到改期的会话。选错片尾会有演练提示。页面复用了工作台布局和会话列表，消息、任务、纠错和记忆均为模拟，刷新即清空。无需登录，不会操作电脑、读写工作台或发送消息。
+
+[Set up the real workspace](https://github.com/octer-ai/skydive_worker/blob/main/INSTALL.en.md) · [在 Mac 上安装](https://github.com/octer-ai/skydive_worker/blob/main/INSTALL.md) · [Planned Octer RSI / 计划接入的 Octer RSI](https://octer.ai/rsi-lab)
+
 Watch the task list at 00:09. One teammate changes the brief while the other request stays on the list. At 00:19, Skydive saves a check for future deliveries in Self-Evolving Memory.
 
 The 30-second cut uses simulated Feishu chats, a guided Mac recording, added progress labels and AI narration.
