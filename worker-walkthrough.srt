@@ -1,0 +1,76 @@
+1
+00:00:00,100 --> 00:00:05,340
+Two teammates, one Mac. Can Skydive change one task without
+losing the other?
+
+2
+00:00:05,400 --> 00:00:11,750
+To try it, review the default permissions and run the setup
+script on a Mac with Skydive.
+
+3
+00:00:12,000 --> 00:00:18,350
+Connect a Feishu bot, grant Mac permissions, then verify the
+bot replies forty-two to the test message.
+
+4
+00:00:20,000 --> 00:00:24,540
+Here’s a guided recording at double speed, with simulated
+chats.
+
+5
+00:00:24,600 --> 00:00:30,440
+Mia wants a video for September twelfth. Watch the right side
+of the workbench.
+
+6
+00:00:30,500 --> 00:00:36,850
+Skydive works on your Mac and logs its progress.
+
+7
+00:00:39,000 --> 00:00:42,940
+A second teammate, Ben, needs two lunch quotes compared.
+
+8
+00:00:43,000 --> 00:00:47,940
+Skydive records the request and returns to the video.
+
+9
+00:00:48,000 --> 00:00:53,940
+Now Mia changes the date. Only the September nineteenth
+version should go out.
+
+10
+00:00:54,000 --> 00:00:59,940
+That changes the first task. The lunch comparison stays on
+the list.
+
+11
+00:01:00,000 --> 00:01:06,350
+Watch the green end card. Skydive replays the edit and checks
+the new date.
+
+12
+00:01:13,500 --> 00:01:18,940
+Here’s the part worth remembering. The next video will have a
+different date.
+
+13
+00:01:19,000 --> 00:01:25,350
+Skydive saves the habit of checking the ending against the
+latest brief in Self-Evolving Memory.
+
+14
+00:01:26,000 --> 00:01:29,940
+The revised file goes back to Mia.
+
+15
+00:01:30,000 --> 00:01:35,940
+Then Skydive picks up the comparison and sends Ben the answer
+in his own chat.
+
+16
+00:01:36,000 --> 00:01:42,350
+Both jobs are done. Try the three-message test in the GitHub
+repository.
+
