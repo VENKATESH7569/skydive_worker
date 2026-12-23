@@ -130,6 +130,17 @@ class ScheduleTests(unittest.TestCase):
         self.assertFalse(self.messages('oc_private'))
         self.assertFalse(self.items())
 
+    def test_monthly_across_new_year_and_short_february(self):
+        self.save(start='2026-12-31T08:30',cadence='monthly',end='2027-03-31T08:30')
+        self.tick('2026-12-31T08:30')
+        self.assertEqual(self.items()[0]['next_at'],'2027-01-31T08:30')
+        self.tick('2027-01-31T08:30')
+        self.assertEqual(self.items()[0]['next_at'],'2027-02-28T08:30')
+        self.tick('2027-02-28T08:30')
+        self.assertEqual(self.items()[0]['next_at'],'2027-03-31T08:30')
+        self.tick('2027-03-31T08:30')
+        self.assertIsNone(self.items()[0]['next_at'])
+
     @patch('sky.time.sleep')
     @patch('sky.focus')
     @patch('sky.synced',return_value=True)
