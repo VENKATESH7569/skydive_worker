@@ -4,6 +4,8 @@
 
 You can check how a monthly reminder moves through February or spot a confusing instruction without connecting a chat account. The browser demo uses sample conversations. The tests below use local fixtures and send no messages.
 
+[Run the scheduler in Colab](https://colab.research.google.com/github/octer-ai/skydive_worker/blob/main/docs/schedule-lab.ipynb) or [read the saved results](docs/schedule-lab.ipynb). Change the year or reminder state and run all cells. Colab may require Google sign-in.
+
 ## Run a small check
 
 With Git and Python 3 with SQLite (tested on Python 3.9.6), run these commands from a fresh directory. If you have a fork, clone that instead.
@@ -33,6 +35,8 @@ For a live end-to-end test, follow the [installation guide](INSTALL.en.md). The 
 [选一个新手任务](https://github.com/octer-ai/skydive_worker/labels/good%20first%20issue) · [用示例会话体验一次改需求](https://octer-ai.github.io/skydive_worker/?start=handoff&lang=zh)
 
 先看任务下面有没有人接手，再用中文或英文留言说明思路，遇到问题也可以直接问。上面的三行命令只需 Git 和带 SQLite 的 Python 3，无需登录飞书、安装工作台或授权桌面操作。它们不会发送消息，也不能验证真实投递。
+
+[在 Colab 运行调度实验](https://colab.research.google.com/github/octer-ai/skydive_worker/blob/main/docs/schedule-lab.ipynb)，改动年份或提醒状态再运行全部单元格。Colab 可能需要登录 Google，也可以直接[阅读保存的结果](docs/schedule-lab.ipynb)。
 
 日程测试从 [test_schedules.py](test_schedules.py) 的模拟时钟入手。核对按钮名称可以看 [test_language.py](test_language.py)。改文档时请对照[中文用法](docs/USAGE.md)和[英文指南](INSTALL.en.md)，写清用户看到了什么、下一步怎么做。
 

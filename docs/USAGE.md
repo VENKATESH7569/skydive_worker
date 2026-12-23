@@ -49,6 +49,8 @@
 
 在工作台的会话中核对编号。单看「待处理」无法判断提醒是否已经发出。工作台不会自动把编号带到飞书，请按日期和任务内容核对「工作日志 → ToDo」和飞书原会话中的回复，避免重复工作。反馈结果时，在工作台对应的日程记录上点「回复」。
 
+[运行日程实验，看看两天后会有几条提醒](schedule-lab.ipynb)。也可以直接查看保留的运行结果，无需连接飞书或安装工作台。
+
 ## 使用范围
 
 编辑 `~/Library/Application Support/FeishuSkydive/config.json` 时保留安装器生成的应用、所有者、机器人和 CLI 路径字段。以下是可选字段，修改后运行 `bash service.sh stop`，再运行 `bash service.sh start`。

@@ -151,6 +151,8 @@ Take a **Daily report** scheduled for 9 a.m. in a project chat. Yesterday’s re
 
 Check both numbers in the Worker Desk chat. The **Pending** label alone does not tell you whether the reminder was sent. Check **Work log → ToDo** and recent Feishu replies by date and task before repeating work. Worker does not automatically include the number in Feishu. Click **Reply** on the matching local entry to send the result.
 
+[Try both mornings in a runnable notebook](docs/schedule-lab.ipynb). You can inspect the results without connecting a chat or installing the app.
+
 **Weekly review** runs on Mondays at 4 a.m. local time. It keeps the summary and daily details in **Work log → Archived** on this Mac. ToDo items with no update for more than 72 hours are flagged. Skydive is instructed to ask the requester in the original conversation whether the work is still needed, even when there is nothing to archive. It should leave unanswered items open and avoid repeated reminders. Select **Reply without quote** or **Quote & reply** before adding a to-do to link the original message. Edit or delete the built-in schedule under **Schedule**.
 
 ### Recovery
