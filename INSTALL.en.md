@@ -144,10 +144,12 @@ Once a chat appears, open **Schedule → Add schedule**. Enter a title and promp
 
 Keep the Mac and Worker Desk running. At the scheduled time, Skydive receives the prompt and a reference number. It should reply on the matching local entry in the chosen chat. Blocked tasks can remain pending. Upgrades preserve your instructions.
 
-For example, suppose a daily **Daily report** schedule posts to a project chat at 9 a.m. If yesterday’s report has no reply yet, what happens at 9 a.m. today depends on whether yesterday’s reminder was dispatched:
+Take a **Daily report** scheduled for 9 a.m. in a project chat. Yesterday’s report still has no reply. Will a new task appear today?
 
-- **Still queued for Skydive:** If yesterday’s entry (such as `#A1B2C3D4 Daily report`) has not been sent to Skydive yet, today’s 9 a.m. tick advances the next scheduled run without inserting a duplicate, keeping a single **Pending** reminder for that schedule.
-- **Dispatched without a reply:** Once yesterday’s `#A1B2C3D4` prompt has been sent to Skydive (or marked **Pending · Alert unconfirmed**), today’s 9 a.m. tick creates a new entry with a new reference number, such as `#E5F60718 Daily report`, because yesterday’s task may still be awaiting a result. Before repeating work, check the bound chat and **Work log → ToDo** in Worker Desk (plus recent replies in Feishu) for both `#A1B2C3D4` and `#E5F60718`, and click **Reply** on the matching entry once the result is ready.
+- **Still queued for Skydive.** If yesterday’s reminder is still waiting to be sent, the next run time advances at 9 a.m. Only one queued reminder remains.
+- **Sent or delivery unconfirmed.** Today’s run gets a new local number (for example, `#E5F60718`) even if yesterday’s task (`#A1B2C3D4`) is unfinished. **Pending · Alert unconfirmed** means Worker could not verify delivery to Skydive.
+
+Check both numbers in the Worker Desk chat. The **Pending** label alone does not tell you whether the reminder was sent. Check **Work log → ToDo** and recent Feishu replies by date and task before repeating work. Worker does not automatically include the number in Feishu. Click **Reply** on the matching local entry to send the result.
 
 **Weekly review** runs on Mondays at 4 a.m. local time. It keeps the summary and daily details in **Work log → Archived** on this Mac. ToDo items with no update for more than 72 hours are flagged. Skydive is instructed to ask the requester in the original conversation whether the work is still needed, even when there is nothing to archive. It should leave unanswered items open and avoid repeated reminders. Select **Reply without quote** or **Quote & reply** before adding a to-do to link the original message. Edit or delete the built-in schedule under **Schedule**.
 
